@@ -15,7 +15,7 @@
 
     "flavor_text": "",
     "flavor_text_region": { "attached": true },
-    "flavor_text_format": "<blockquote>{value}</blockquote>\n",
+    "flavor_text_format": "::: blockquote\n{value}\n:::\n",
 
     "text": "",
     "text_region": {

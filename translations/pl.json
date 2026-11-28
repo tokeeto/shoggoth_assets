@@ -5,13 +5,13 @@
 	"AGENDA": "TAJEMNICA",
 	"UPGRADES": "USPRAWNIENIE",
 	"ENEMY": "WRÓG",
-	"EVENT": "<margin 8>WYDARZ.",
+	"EVENT": "::: margin 8\nWYDARZ.",
 	"KEY": "KLUCZ",
 	"LOCATION": "LOKALIZACJA",
-	"SKILL": "<margin 8>UMIEJĘT.",
+	"SKILL": "::: margin 8\nUMIEJĘT.",
 	"STORY": "FABUŁA",
 	"TREACHERY": "PODSTĘP",
-	"ASSET": "<margin 8><size 40>ATUT",
+	"ASSET": "::: margin 8\n<size 40>ATUT",
 	"WEAKNESS": "OSŁABIENIE",
 	"BASIC WEAKNESS": "PODSTAWOWE OSŁABIENIE"
 }
