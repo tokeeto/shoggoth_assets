@@ -122,8 +122,10 @@
         {
             "when": ["reward"],
             "set": {
-                "template": "chapter_1/asset_neutral<subtitle>",
-                "icons_box": "skill_box_neutral.png"
+                "template": "chapter_1/skill_neutral<subtitle>",
+                "icons_box": "skill_box_neutral.png",
+                "level_overlay": "{card_class}_{level}.png",
+                "level_region": { "x": 106, "y": 98, "width": 242, "height": 242 }
             }
         }
     ]
