@@ -154,7 +154,7 @@
         {
             "when": ["reward"],
             "set": {
-                "template": "chapter_1/asset_neutral<subtitle>",
+                "template": "chapter_1/event_neutral<subtitle>",
                 "icons_box": "skill_box_neutral.png"
             }
         }
