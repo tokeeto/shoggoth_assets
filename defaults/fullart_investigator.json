@@ -39,8 +39,10 @@
     "combat_region": { "x": 184, "y": 816, "width": 120, "height": 120 },
     "agility_region": { "x": 184, "y": 1002, "width": 120, "height": 120 },
 
-    "health_region": { "x": 1540, "y": 172, "width": 120, "height": 160 },
+    "health_region": { "x": 1540, "y": 172, "width": 140, "height": 170 },
     "sanity_region": { "x": 1714, "y": 172, "width": 200, "height": 160 },
+    "draw_health_overlay": true,
+    "draw_sanity_overlay": true,
 
     "copyright_region": { "x": 72, "y": 1480, "width": 2100, "height": 40 },
 
