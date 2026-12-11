@@ -1,0 +1,9 @@
+{
+  "card_type": "ultimatum",
+  "template": "ultimatums/Ultimatum-Back-Small",
+  "template_bleed": true,
+
+  "variants": [
+    { "when": ["boon", "multi"], "set": { "template": "ultimatums/Boon-Back-Small" } }
+  ]
+}

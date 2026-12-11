@@ -1,6 +1,6 @@
 {
     "card_type": "ultimatum",
-    "template": "ultimatums/Boon-Common-Small",
+    "template": "ultimatums/Ultimatum-Common-Small",
     "template_bleed": true,
 
     "name": "<name>",
@@ -27,7 +27,7 @@
     "flavor_text_region": { "attached": true },
     "flavor_text_format": "\n::: valign center, center\n<i>{value}</i>",
 
-    "illustration_region": { "x": 0, "y": 0, "width": 1644, "height": 1152 },
+    "illustration_region": { "x": 0, "y": 400, "width": 1644, "height": 1152 },
 
     "illustrator": "",
     "illustrator_region": { "x": 153, "y": 2097, "width": 1360, "height": 40 },
@@ -57,6 +57,11 @@
                 "collection_total_region": { "x": 938, "y": 2096, "width": 350, "height": 40 },
                 "collection_total_font": { "font": "bold", "size": 38, "color": "white", "alignment": "right" }
             }
-        }
+        },
+        { "when": "boon", "set": { "template": "ultimatums/Boon-Common-Small" } },
+        { "when": "refraction", "set": { "template": "ultimatums/Ultimatum-Refraction-NoSet-Small" } },
+        { "when": "refraction & encounter", "set": { "template": "ultimatums/Ultimatum-Refraction-Small" } },
+        { "when": "multi", "set": { "template": "ultimatums/Boon-Refraction-NoSet-Small" } },
+        { "when": "multi & encounter", "set": { "template": "ultimatums/Boon-Refraction-Small" } }
     ]
 }
