@@ -1,0 +1,6 @@
+{
+	"card_type": "asset",
+	"parent": "asset",
+	"template": "chapter_2/asset_<class><subtitle>",
+	"editor": "asset"
+}

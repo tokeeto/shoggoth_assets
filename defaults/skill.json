@@ -61,6 +61,9 @@
         "alignment": "center"
     },
 
+    "slot_1_region": { "x": 1300, "y": 1875, "width": 224, "height": 224 },
+    "slot_2_region": { "x": 1060, "y": 1875, "width": 224, "height": 224 },
+
     "illustrator": "",
     "illustrator_region": { "x": 153, "y": 2097, "width": 1360, "height": 40 },
     "illustrator_font": { "font": "bold", "size": 38, "color": "white", "alignment": "left" },
