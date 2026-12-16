@@ -2,5 +2,6 @@
 	"card_type": "skill",
 	"parent": "skill",
 	"template": "chapter_2/skill_<class>",
-	"editor": "skill"
+	"editor": "skill",
+	"text_polygon": null
 }
