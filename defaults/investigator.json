@@ -66,19 +66,19 @@
     },
 
     "illustrator": "",
-    "illustrator_region": { "x": 1238, "y": 1480, "width": 562, "height": 40 },
+    "illustrator_region": { "x": 1238, "y": 1484, "width": 562, "height": 40 },
     "illustrator_font": {
         "font": "bold",
-        "size": 38,
+        "size": 36,
         "color": "white",
         "alignment": "left"
     },
 
     "copyright": "<copyright>",
-    "copyright_region": { "x": 1184, "y": 1480, "width": 1062, "height": 40 },
+    "copyright_region": { "x": 1184, "y": 1484, "width": 1062, "height": 40 },
     "copyright_font": {
         "font": "bold",
-        "size": 38,
+        "size": 36,
         "color": "white",
         "alignment": "center"
     },
@@ -91,10 +91,10 @@
         "alignment": "right"
     },
     "collection_number": "<exn>",
-    "collection_number_region": { "x": 2035, "y": 1480, "width": 170, "height": 40},
+    "collection_number_region": { "x": 2035, "y": 1484, "width": 170, "height": 40},
     "collection_number_font": {
         "font": "bold",
-        "size": 38,
+        "size": 36,
         "color": "white",
         "alignment": "left"
     },
